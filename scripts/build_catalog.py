@@ -97,7 +97,11 @@ def build():
         except Exception:  # noqa: BLE001
             existing = {}
 
-    catalog = {"name": sources.get("catalog_name", "Custom Payloads"), "payloads": []}
+    catalog = {
+        "name": sources.get("catalog_name", "Custom Payloads"),
+        "icons_url": sources.get("icons_url", "icons.json"),
+        "payloads": [],
+    }
 
     for src in sources["payloads"]:
         sid = src["id"]
@@ -124,6 +128,7 @@ def build():
                 "category": src.get("category", "Uncategorized"),
                 "author": src.get("author", ""),
                 "checksum": checksum,
+                "icon_key": src.get("icon_key", ""),
                 "details_url": src.get("details_url", ""),
                 "source": src.get("source", ""),
             }

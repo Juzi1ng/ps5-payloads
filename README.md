@@ -20,8 +20,9 @@
 
 | 文件 | 作用 |
 |---|---|
-| `payloads.json` | 真正的目录文件，**就是这个的 raw 链接填进管理器**。平时不用手动改，CI 自动刷新。 |
-| `sources.json` | 你想增删 payload 或改名称/描述/分类时，**只改这个**。 |
+| `payloads.json` | 真正的目录文件，**就是这个的 raw 链接填进管理器**。平时不用手动改，CI 自动刷新。顶层含 `icons_url`，每条含稳定 `icon_key`。 |
+| `icons.json` | 图标库（复刻官方写法）：每个 `icon_key` 对应一张 base64 的 PNG/JPEG/SVG logo。6 个复用官方原图，3 个（kstuff-ng-p2k / kraken-mount / OmniPad-CE）取自各项目官方 logo。 |
+| `sources.json` | 你想增删 payload 或改名称/描述/分类时，**只改这个**。每条的 `icon_key` 是稳定值，CI 重建时会保留。 |
 | `scripts/build_catalog.py` | 读取 `sources.json`，查各仓库最新 release，重写 `payloads.json`。 |
 | `.github/workflows/update-payloads.yml` | 每天定时 + 手动触发运行上面的脚本并提交。 |
 
@@ -36,7 +37,7 @@
    - Create repository。
 
 3. **上传这些文件**：在仓库页 **Add file → Upload files**，把本目录下的
-   `payloads.json`、`sources.json`、`scripts/build_catalog.py`、`.github/workflows/update-payloads.yml`
+   `payloads.json`、`sources.json`、`icons.json`、`scripts/build_catalog.py`、`.github/workflows/update-payloads.yml`
    拖进去提交（保持 `scripts/` 和 `.github/workflows/` 的层级）。
    （或本地用 git push，见下。）
 
