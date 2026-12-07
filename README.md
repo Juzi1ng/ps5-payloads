@@ -26,26 +26,6 @@
 | `scripts/build_catalog.py` | 读取 `sources.json`，查各仓库最新 release，重写 `payloads.json`。 |
 | `.github/workflows/update-payloads.yml` | 每天定时 + 手动触发运行上面的脚本并提交。 |
 
-## 第一次部署（新建仓库）
-
-1. **找到你的 owner（用户名）**：打开 https://github.com ，点右上角你的头像 → **Your profile**。浏览器地址栏 `https://github.com/XXXXX` 里的 `XXXXX` 就是你的 owner。
-
-2. **新建仓库**：GitHub 右上 **+ → New repository**。
-   - Repository name：填 `ps5-payloads`（可自定义）。
-   - 选 **Public**。
-   - 勾选 **Add a README file**。
-   - Create repository。
-
-3. **上传这些文件**：在仓库页 **Add file → Upload files**，把本目录下的
-   `payloads.json`、`sources.json`、`icons.json`、`scripts/build_catalog.py`、`.github/workflows/update-payloads.yml`
-   拖进去提交（保持 `scripts/` 和 `.github/workflows/` 的层级）。
-   （或本地用 git push，见下。）
-
-4. **开启 Actions**：仓库 **Settings → Actions → General**，"Workflow permissions" 选 **Read and write permissions**（脚本需要写回 payloads.json）。保存。
-
-5. **首次刷新**：仓库 **Actions → Update Payload Catalog → Run workflow**（手动触发一次）。跑完 `payloads.json` 里所有条目的 checksum / 日期都会被自动补全。
-   - 即使不手动跑，`payloads.json` 已经带正确的版本和链接，源现在就能用；定时任务会在每天自动维护。
-
 ## 在管理器里添加源
 
 把下面链接填进管理器 **Settings → Manage Sources → Add Source**：
