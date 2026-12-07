@@ -87,6 +87,15 @@ def date_only(iso):
     return iso.split("T")[0] if iso else ""
 
 
+def clean_version(tag, transforms):
+    """Apply optional ordered [pattern, replacement] regex rules to a release tag
+    to derive the display version (e.g. v1.04-p2k.4 -> 1.04.4)."""
+    version = tag or ""
+    for pattern, repl in transforms or []:
+        version = re.sub(pattern, repl, version)
+    return version
+
+
 def build():
     sources = load_json(SOURCES)
     existing = {}
@@ -123,7 +132,7 @@ def build():
                 "filename": asset["name"],
                 "url": download_url,
                 "description": src.get("description", ""),
-                "version": release.get("tag_name", ""),
+                "version": clean_version(release.get("tag_name", ""), src.get("version_transform")),
                 "last_update": date_only(release.get("published_at", "")),
                 "category": src.get("category", "Uncategorized"),
                 "author": src.get("author", ""),

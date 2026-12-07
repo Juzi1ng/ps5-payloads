@@ -6,6 +6,7 @@
       "id": "kstuff-ng-p2k",
       "repo": "Pharaoh2k/kstuff-ng-p2k",
       "asset_match": "kstuff-ng-p2k-.*\\.elf$",
+      "version_transform": [["^v", ""], ["-p2k\\.", "."]],
       "name": "Kstuff NG (p2k fork)",
       "category": "Kernel Patches",
       "author": "Pharaoh2k",
@@ -99,7 +100,7 @@
       "icon_key": "2b0cf74deebf5cfad6ff043fcfa02ae60526dfbece194cca38a04365944f3caf"
     },
     {
-      "id": "webkit-autoloader",
+      "id": "webkit-autoloader-installer",
       "repo": "itsPLK/ps5-webkit-autoloader",
       "asset_match": "webkit-autoloader-installer.*\\.elf$",
       "name": "WebKit Autoloader (installer)",
