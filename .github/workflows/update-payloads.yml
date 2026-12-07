@@ -1,0 +1,43 @@
+name: Update Payload Catalog
+
+on:
+  schedule:
+    # Run daily at 06:30 UTC (14:30 Beijing). Adjust as you like.
+    - cron: "30 6 * * *"
+  workflow_dispatch: {}  # allows manual "Run workflow" from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: payload-catalog
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build catalog from latest releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/build_catalog.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -n "$(git status --porcelain payloads.json)" ]]; then
+            git add payloads.json
+            git commit -m "chore: refresh payload catalog [skip ci]"
+            git push
+          else
+            echo "payloads.json unchanged, nothing to commit"
+          fi
