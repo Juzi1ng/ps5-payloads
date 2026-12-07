@@ -1,0 +1,104 @@
+{
+  "catalog_name": "Community PS5 Payloads",
+  "payloads": [
+    {
+      "id": "kstuff-ng-p2k",
+      "repo": "Pharaoh2k/kstuff-ng-p2k",
+      "asset_match": "kstuff-ng-p2k-.*\\.elf$",
+      "name": "Kstuff NG (p2k fork)",
+      "category": "Kernel Patches",
+      "author": "Pharaoh2k",
+      "description": "Startup-optimized and audit-hardened fork of kstuff-ng. FPKG support, FSELF loading, integrated rest-mode handling.",
+      "details_url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/blob/main/README.md",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
+    },
+    {
+      "id": "kstuff-ng",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset_match": "kstuff\\.elf$",
+      "name": "Kstuff NG (upstream)",
+      "category": "Kernel Patches",
+      "author": "EchoStretch",
+      "description": "Upstream kstuff-ng: kernel and shell patches for FPKG/FSELF on PS5, with rest-mode handling.",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng#readme",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases"
+    },
+    {
+      "id": "shadowmountplus",
+      "repo": "drakmor/ShadowMountPlus",
+      "asset_match": "shadowmountplus\\.elf$",
+      "name": "ShadowMountPlus",
+      "category": "Mounting",
+      "author": "drakmor",
+      "description": "Advanced mounting payload for external/app storage on jailbroken PS5.",
+      "details_url": "https://github.com/drakmor/ShadowMountPlus#readme",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases"
+    },
+    {
+      "id": "nanodns",
+      "repo": "drakmor/nanoDNS",
+      "asset_match": "nanodns\\.elf$",
+      "name": "nanoDNS",
+      "category": "Networking",
+      "author": "drakmor",
+      "description": "Lightweight local DNS redirector for PS5 (block/update routing, custom DNS).",
+      "details_url": "https://github.com/drakmor/nanoDNS#readme",
+      "source": "https://github.com/drakmor/nanoDNS/releases"
+    },
+    {
+      "id": "kraken-mount",
+      "repo": "quer3q/kraken-mount",
+      "asset_match": "kraken-mount\\.elf$",
+      "name": "Kraken Mount",
+      "category": "Mounting",
+      "author": "quer3q",
+      "description": "Mounting payload for jailbroken PS5.",
+      "details_url": "https://github.com/quer3q/kraken-mount#readme",
+      "source": "https://github.com/quer3q/kraken-mount/releases"
+    },
+    {
+      "id": "onionhen",
+      "repo": "aydencharles/onionHEN",
+      "asset_match": "OnionHEN\\.elf$",
+      "name": "OnionHEN",
+      "category": "HEN Enabler",
+      "author": "aydencharles",
+      "description": "Yet another HEN enabler for jailbroken PS5.",
+      "details_url": "https://github.com/aydencharles/onionHEN#readme",
+      "source": "https://github.com/aydencharles/onionHEN/releases"
+    },
+    {
+      "id": "prefbar",
+      "repo": "X1NONs/PrefBar",
+      "asset_match": "[Pp]refbar_.*\\.elf$",
+      "name": "PrefBar",
+      "category": "UI Overlay",
+      "author": "X1NONs",
+      "description": "On-screen preference/status overlay bar for PS5.",
+      "details_url": "https://github.com/X1NONs/PrefBar#readme",
+      "source": "https://github.com/X1NONs/PrefBar/releases"
+    },
+    {
+      "id": "omnipad-ce",
+      "repo": "jpemendonca/OmniPad-CE",
+      "asset_match": "OmniPad-CE\\.elf$",
+      "name": "OmniPad-CE",
+      "category": "Controller / USB",
+      "author": "jpemendonca",
+      "description": "OmniPad-CE: controller / USB helper payload for PS5.",
+      "details_url": "https://github.com/jpemendonca/OmniPad-CE#readme",
+      "source": "https://github.com/jpemendonca/OmniPad-CE/releases"
+    },
+    {
+      "id": "webkit-autoloader",
+      "repo": "itsPLK/ps5-webkit-autoloader",
+      "asset_match": "webkit-autoloader-installer.*\\.elf$",
+      "name": "WebKit Autoloader (installer)",
+      "category": "Installer",
+      "author": "itsPLK",
+      "description": "One-shot installer ELF for the WebKit autoloader; load once to enable auto-loading, then it takes effect at boot (not a repeatedly-launched service).",
+      "details_url": "https://github.com/itsPLK/ps5-webkit-autoloader#readme",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases"
+    }
+  ]
+}
