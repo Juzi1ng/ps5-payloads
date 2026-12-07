@@ -48,14 +48,3 @@ https://raw.githubusercontent.com/Juzi1ng/ps5-payloads/main/payloads.json
 - 其余 `name/category/author/description/source/details_url` 是展示信息。
 
 改完提交 push，CI 下次运行会自动重建 `payloads.json`（也可手动 Run workflow 立即生效）。
-
-## 可选：用本地 git 代替网页上传
-
-```bash
-git clone https://github.com/Juzi1ng/ps5-payloads.git
-cd ps5-payloads
-# 把 payloads.json、sources.json、scripts/、.github/ 放进来
-git add .
-git commit -m "add custom payload catalog"
-git push
-```
