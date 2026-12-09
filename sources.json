@@ -6,7 +6,16 @@
       "id": "kstuff-ng-p2k",
       "repo": "Pharaoh2k/kstuff-ng-p2k",
       "asset_match": "kstuff-ng-p2k-.*\\.elf$",
-      "version_transform": [["^v", ""], ["-p2k\\.", "."]],
+      "version_transform": [
+        [
+          "^v",
+          ""
+        ],
+        [
+          "-p2k\\.",
+          "."
+        ]
+      ],
       "name": "Kstuff NG (p2k fork)",
       "category": "Kernel Patches",
       "author": "Pharaoh2k",
@@ -110,6 +119,18 @@
       "details_url": "https://github.com/itsPLK/ps5-webkit-autoloader#readme",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
       "icon_key": "50551d47dc962b47d51fba9358c25c905f98bbb832c59c8dd68b681fadaa6b44"
+    },
+    {
+      "id": "garlic-savemgr",
+      "repo": "earthonion/garlic-savemgr",
+      "asset_match": "garlic-savemgr\\.elf$",
+      "name": "Garlic SaveMgr",
+      "category": "Save Management",
+      "author": "earthonion",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "details_url": "https://github.com/earthonion/garlic-savemgr#readme",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "icon_key": "b0aa0aa28751a6f943f70b30d8511ae767124b0de2c28faf953eae855540e89f"
     }
   ]
 }

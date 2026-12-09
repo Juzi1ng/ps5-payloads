@@ -1,6 +1,5 @@
 {
   "name": "Community PS5 Payloads",
-  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "kstuff-ng-p2k",
@@ -13,9 +12,9 @@
       "category": "Kernel Patches",
       "author": "Pharaoh2k",
       "checksum": "6649de51df1122740a4a26889f3886549d9047b293f0ee661dd0776fa451c6b6",
-      "icon_key": "e9ec6de0770d634cd2f891981333cefa76c2cb0ed14b5ecf031e0677278752cf",
       "details_url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/blob/main/README.md",
-      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "icon_key": "e9ec6de0770d634cd2f891981333cefa76c2cb0ed14b5ecf031e0677278752cf"
     },
     {
       "id": "kstuff-ng",
@@ -24,13 +23,13 @@
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
       "description": "Upstream kstuff-ng: kernel and shell patches for FPKG/FSELF on PS5, with rest-mode handling.",
       "version": "v1.04",
-      "last_update": "2026-12-04",
+      "last_update": "",
       "category": "Kernel Patches",
       "author": "EchoStretch",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "icon_key": "f75985639e14c80a8bef3df9b09f5cbfb56f30df28433d8398da3de15db04ed5",
+      "checksum": "",
       "details_url": "https://github.com/EchoStretch/kstuff-ng#readme",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases"
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "icon_key": "f75985639e14c80a8bef3df9b09f5cbfb56f30df28433d8398da3de15db04ed5"
     },
     {
       "id": "shadowmountplus",
@@ -39,13 +38,13 @@
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
       "description": "Advanced mounting payload for external/app storage on jailbroken PS5.",
       "version": "1.7beta12",
-      "last_update": "2026-11-08",
+      "last_update": "",
       "category": "Mounting",
       "author": "drakmor",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "icon_key": "c240aa57fabee71e842ac32926d57a86bfb987a6999d5c0476ead0c79db56c07",
+      "checksum": "",
       "details_url": "https://github.com/drakmor/ShadowMountPlus#readme",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases"
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "icon_key": "c240aa57fabee71e842ac32926d57a86bfb987a6999d5c0476ead0c79db56c07"
     },
     {
       "id": "nanodns",
@@ -54,13 +53,13 @@
       "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
       "description": "Lightweight local DNS redirector for PS5 (block/update routing, custom DNS).",
       "version": "0.4",
-      "last_update": "2026-08-04",
+      "last_update": "",
       "category": "Networking",
       "author": "drakmor",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-      "icon_key": "8964b73b7f602d65beeef05a5c46bd3f3b7293f79bee6e3a9b2fea6e6fe524ad",
+      "checksum": "",
       "details_url": "https://github.com/drakmor/nanoDNS#readme",
-      "source": "https://github.com/drakmor/nanoDNS/releases"
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "icon_key": "8964b73b7f602d65beeef05a5c46bd3f3b7293f79bee6e3a9b2fea6e6fe524ad"
     },
     {
       "id": "kraken-mount",
@@ -69,13 +68,13 @@
       "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
       "description": "Mounting payload for jailbroken PS5.",
       "version": "v0.4.4",
-      "last_update": "2026-12-02",
+      "last_update": "",
       "category": "Mounting",
       "author": "quer3q",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
-      "icon_key": "a7f9dd62e9433ea83beb66783667941b997d1048c1f99cd516ae1585c253e07d",
+      "checksum": "",
       "details_url": "https://github.com/quer3q/kraken-mount#readme",
-      "source": "https://github.com/quer3q/kraken-mount/releases"
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "icon_key": "a7f9dd62e9433ea83beb66783667941b997d1048c1f99cd516ae1585c253e07d"
     },
     {
       "id": "onionhen",
@@ -84,13 +83,13 @@
       "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
       "description": "Yet another HEN enabler for jailbroken PS5.",
       "version": "v1.0.0-beta3",
-      "last_update": "2026-12-07",
+      "last_update": "",
       "category": "HEN Enabler",
       "author": "aydencharles",
-      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-      "icon_key": "9cf4b87548f355d35c2b0d16b67b87703d5f7de5c7f779f11a95344bd6599f3a",
+      "checksum": "",
       "details_url": "https://github.com/aydencharles/onionHEN#readme",
-      "source": "https://github.com/aydencharles/onionHEN/releases"
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "icon_key": "9cf4b87548f355d35c2b0d16b67b87703d5f7de5c7f779f11a95344bd6599f3a"
     },
     {
       "id": "prefbar",
@@ -99,13 +98,13 @@
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
       "description": "On-screen preference/status overlay bar for PS5.",
       "version": "v0.3.1",
-      "last_update": "2026-11-24",
+      "last_update": "",
       "category": "UI Overlay",
       "author": "X1NONs",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "icon_key": "8c0f22668387c73356291247e1a15262a1d9dcc531698ca2f8754e09fb507041",
+      "checksum": "",
       "details_url": "https://github.com/X1NONs/PrefBar#readme",
-      "source": "https://github.com/X1NONs/PrefBar/releases"
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "icon_key": "8c0f22668387c73356291247e1a15262a1d9dcc531698ca2f8754e09fb507041"
     },
     {
       "id": "omnipad-ce",
@@ -114,28 +113,44 @@
       "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.3/OmniPad-CE.elf",
       "description": "OmniPad-CE: controller / USB helper payload for PS5.",
       "version": "v1.7.3",
-      "last_update": "2026-12-05",
+      "last_update": "",
       "category": "Controller / USB",
       "author": "jpemendonca",
-      "checksum": "05dc69c9047d2fe916aba72d390cdb7a4eebd392f819d1e2d9ea88f2bfac0ab0",
-      "icon_key": "2b0cf74deebf5cfad6ff043fcfa02ae60526dfbece194cca38a04365944f3caf",
+      "checksum": "",
       "details_url": "https://github.com/jpemendonca/OmniPad-CE#readme",
-      "source": "https://github.com/jpemendonca/OmniPad-CE/releases"
+      "source": "https://github.com/jpemendonca/OmniPad-CE/releases",
+      "icon_key": "2b0cf74deebf5cfad6ff043fcfa02ae60526dfbece194cca38a04365944f3caf"
     },
     {
       "id": "webkit-autoloader-installer",
       "name": "WebKit Autoloader (installer)",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+      "filename": "webkit-autoloader-installer_v0.8.4.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
       "description": "One-shot installer ELF for the WebKit autoloader; load once to enable auto-loading, then it takes effect at boot (not a repeatedly-launched service).",
-      "version": "v0.9.0",
-      "last_update": "2026-12-07",
+      "version": "v0.8.4",
+      "last_update": "",
       "category": "Installer",
       "author": "itsPLK",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "icon_key": "50551d47dc962b47d51fba9358c25c905f98bbb832c59c8dd68b681fadaa6b44",
+      "checksum": "",
       "details_url": "https://github.com/itsPLK/ps5-webkit-autoloader#readme",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases"
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "icon_key": "50551d47dc962b47d51fba9358c25c905f98bbb832c59c8dd68b681fadaa6b44"
+    },
+    {
+      "id": "garlic-savemgr",
+      "name": "Garlic SaveMgr",
+      "filename": "garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "version": "v2.0.4",
+      "last_update": "",
+      "category": "Save Management",
+      "author": "earthonion",
+      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
+      "icon_key": "b0aa0aa28751a6f943f70b30d8511ae767124b0de2c28faf953eae855540e89f",
+      "details_url": "https://github.com/earthonion/garlic-savemgr#readme",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases"
     }
-  ]
+  ],
+  "icons_url": "icons.json"
 }
